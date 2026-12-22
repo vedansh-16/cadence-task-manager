@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment files (keep .env.example trackable)
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Logs and temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+tmp/
+temp/
+.cache/
+
+# Local private uploads & storage (development only)
+backend/storage/
+storage/
+uploads/
+
+# Test and coverage outputs
+coverage/
+frontend/coverage/
+backend/coverage/
+test-results/
+playwright-report/
+blob-report/
+
+# Sensitive keys and credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
